@@ -1,0 +1,20 @@
+{
+  "name": "Vue3 + Vite + PWA (SW)",
+  "short_name": "Vue PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#42b883",
+  "icons": [
+    {
+      "src": "/icons/23.png",
+      "sizes": "204x204",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/24.png",
+      "sizes": "204x204",
+      "type": "image/png"
+    }
+  ]
+}
